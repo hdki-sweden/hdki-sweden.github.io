@@ -19,7 +19,9 @@
 @media(max-width:640px){.brand-logo{width:42px;height:42px}.hero-logo{width:210px}.hero-art{padding-bottom:35px}.club-image{height:190px}}
 
 .hero{padding:38px 0 42px}
-.top-language{display:flex;justify-content:flex-end;padding-top:18px}
+.top-language{display:flex;align-items:center;justify-content:flex-end;gap:12px;padding-top:18px}
+.facebook-link{display:grid;place-items:center;width:44px;height:44px;color:#0866ff;border-radius:50%}
+.facebook-link:hover{color:#054cc4}
 .about{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
 .about p{max-width:800px;margin:0 auto;text-align:center;font-size:17px;line-height:1.8;color:var(--muted)}
 .hombu-link{padding:20px 0;border-bottom:1px solid var(--line);text-align:center}
