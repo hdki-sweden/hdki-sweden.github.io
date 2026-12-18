@@ -43,10 +43,10 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 .variant-1 .hero-person-tim .hero-portrait-stage{transform:translateY(-3%)}
 .variant-1 .hero-person-katrine .hero-portrait-stage{transform:translateY(-4%) scale(.91)}
 @media(max-width:640px){.variant-1 .hero-portrait-stage{width:100%;height:88.889%}}
-.variant-1 .hero-rotation-controls{position:absolute;z-index:3;bottom:12px;right:12px;display:flex;gap:6px;align-items:center}
+.variant-1 .hero-rotation-controls{position:absolute;z-index:3;bottom:12px;left:12px;display:flex;gap:6px;align-items:center}
 .variant-1 .hero-rotation-controls[hidden]{display:none}
-.variant-1 .hero-rotation-controls button{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid #ffffff80;border-radius:50%;background:#222a;color:white;font:18px/1 Arial,sans-serif;cursor:pointer}
-.variant-1 .hero-rotation-controls button:hover{background:#222e}
+.variant-1 .hero-rotation-controls button{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid #ffffff55;border-radius:50%;background:#2226;color:#fffd;font:18px/1 Arial,sans-serif;cursor:pointer}
+.variant-1 .hero-rotation-controls button:hover{background:#222b}
 .variant-1 .hero-rotation-controls button[data-pause]{font-size:12px}
 @media(prefers-reduced-motion:reduce){.variant-1 .hero-rotation-slide,.variant-1 .hero-rotation-slide.is-active{transition:none}}
 /* Portrait facts: unboxed, delayed until the corresponding portrait is visible. */
