@@ -32,3 +32,39 @@
 footer .language-switch{color:var(--paper)}
 footer .language-switch [aria-current=page]{color:var(--paper)}
 @media(max-width:640px){.hero{padding:28px 0 32px}.hero-logo{width:min(100%,250px)}footer .language-switch{margin-top:12px}}
+
+/* Nordic hero carousel: keep the dojo and scrolls fixed while rotating cutouts. */
+.variant-1 .hero-rotation-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility 0s linear .8s;overflow:hidden}
+.variant-1 .hero-rotation-slide.is-active{opacity:1;visibility:visible;transition:opacity .8s ease;z-index:1}
+/* The floor shadows sit beneath each transparent portrait, in image coordinates. */
+.variant-1 .hero-portrait-stage{position:relative;width:84.375%;height:100%;flex:none;transform-origin:center bottom}
+.variant-1 .hero-rotation .hero-portrait-stage .hero-portrait-new{position:relative;z-index:1;object-position:center bottom;width:100%;height:100%;object-fit:contain}
+/* The actual cast shadows are baked into the transparent portrait PNG files. */
+.variant-1 .hero-person-tim .hero-portrait-stage{transform:translateY(-3%)}
+.variant-1 .hero-person-katrine .hero-portrait-stage{transform:translateY(-4%) scale(.91)}
+@media(max-width:640px){.variant-1 .hero-portrait-stage{width:100%;height:88.889%}}
+.variant-1 .hero-rotation-controls{position:absolute;z-index:3;bottom:12px;right:12px;display:flex;gap:6px;align-items:center}
+.variant-1 .hero-rotation-controls[hidden]{display:none}
+.variant-1 .hero-rotation-controls button{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid #ffffff80;border-radius:50%;background:#222a;color:white;font:18px/1 Arial,sans-serif;cursor:pointer}
+.variant-1 .hero-rotation-controls button:hover{background:#222e}
+.variant-1 .hero-rotation-controls button[data-pause]{font-size:12px}
+@media(prefers-reduced-motion:reduce){.variant-1 .hero-rotation-slide,.variant-1 .hero-rotation-slide.is-active{transition:none}}
+/* Portrait facts: unboxed, delayed until the corresponding portrait is visible. */
+.variant-1 .hero-person-facts{position:absolute;right:5.5%;top:55%;width:29%;z-index:2;color:#241a14;text-shadow:0 1px 5px #f7e6c6b0;opacity:0;transform:translateY(7px);font-family:'Segoe UI',Arial,sans-serif;pointer-events:none}
+.variant-1 .hero-rotation-slide.is-active .hero-person-facts{animation:hero-facts-in .75s ease-out 1.9s both}
+.variant-1 .hero-person-facts h2{margin:0 0 7px;font:650 clamp(20px,3vw,39px)/1.07 'Segoe UI',Arial,sans-serif;letter-spacing:-.035em}
+.variant-1 .hero-person-facts p{margin:0;font:500 clamp(12px,1.5vw,19px)/1.4 'Segoe UI',Arial,sans-serif}
+.variant-1 .hero-person-facts .hero-person-club{margin-top:5px;font-weight:400;font-size:clamp(11px,1.25vw,16px)}
+@keyframes hero-facts-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.variant-1 .hero-person-facts{right:4%;top:52%;width:29%}.variant-1 .hero-person-facts h2{font-size:clamp(14px,4vw,24px);margin-bottom:5px}.variant-1 .hero-person-facts p{font-size:clamp(10px,2.4vw,14px)}.variant-1 .hero-person-facts .hero-person-club{font-size:clamp(9px,2.2vw,12px);margin-top:3px}.variant-1 .hero-person-grade{display:block}}
+@media(prefers-reduced-motion:reduce){.variant-1 .hero-rotation-slide.is-active .hero-person-facts{animation:none;opacity:1;transform:none}}
+.variant-1 .hero-person-detail-row{display:flex;align-items:stretch;gap:10px}
+.variant-1 .hero-person-detail-text{min-width:0}
+.variant-1 .hero-person-club-logo{position:relative;flex:0 0 clamp(36px,4.6vw,57px)}
+.variant-1 .hero-person-club-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left center}
+.variant-1 .hero-person-club-logo .hero-logo-knockout{filter:url(#hero-logo-transparent)}
+.variant-1 .hero-person-club-logo .hero-logo-heiki{clip-path:polygon(25% 0,100% 1.6%,100% 76.5%,77% 98.5%,0 99%,0 18%,18% 9%,20% 4%)}
+@media(max-width:640px){.variant-1 .hero-person-detail-row{gap:4px}.variant-1 .hero-person-club-logo{flex-basis:clamp(23px,6vw,38px)}}
+/* Match the visible body center of the three cutouts without modifying the approved image. */
+.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(4.85%)}
+@media(max-width:640px){.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(5.75%)}}

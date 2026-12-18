@@ -6,8 +6,8 @@
   <meta name="description" content="HDKI Sweden – tradition, innovation, respekt och samarbete. Hitta din karateklubb och ta kontakt för att veta mer om träningen.">
   <meta name="theme-color" content="#a62b30">
   <title>HDKI Sweden · Karate & gemenskap</title>
-  <link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="design-variants.css"></head>
+  <link rel="stylesheet" href="styles.css?v=c64dcac5c252">
+<link rel="stylesheet" href="design-variants.css?v=789570ecbcf8"></head>
 <body class="variant-1">
   <header class="wrap design-header"><div class="wrap top-language">
     <nav class="language-switch" aria-label="Språk"><a href="index.html" lang="sv" hreflang="sv" aria-current="page">Svenska</a><a href="en.html" lang="en" hreflang="en">English</a></nav>
@@ -15,7 +15,7 @@
   </div><a class="design-brand" href="#innehall" aria-label="HDKI Sweden"><img src="bilder/cropped-HDKI_Flagga_SWEDEN_1000px.jpg" alt="HDKI Sweden" width="1000" height="1182"></a><div class="header-description"><section class="about"><div class="wrap"><p>HDKI är en internationell gemenskap som bygger på respekt, rättvisa och strävan efter högsta kvalitet. Med styrka från våra gemensamma traditioner formar vi en livskraftig, hållbar och nytänkande generation av framtidens karateutövare. Vi finns i 30 länder.</p></div></section></div></header>
   <a class="skip" href="#innehall">Hoppa till innehållet</a>
 <main id="innehall">
-    <section class="hero dojo-scene wrap" aria-label="HDKI Sweden"><div class="dojo-scrolls" aria-hidden="true"><img class="dojo-scroll scroll-karatedo" src="bilder/karatedo-clean.png?v=2" alt=""><img class="dojo-scroll scroll-shuhari" src="bilder/shuhari-matched.png?v=3" alt=""></div><div class="dojo-foreground"><img class="hero-portrait" src="bilder/karate-hero.png" alt="Karateutövare i vit dräkt och svart bälte" width="1537" height="1023" fetchpriority="high"></div></section>
+    <section class="hero dojo-scene wrap hero-rotation" aria-label="HDKI Sweden"><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="hero-logo-transparent" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -0.2126 -0.7152 -0.0722 0 1" result="ink"/><feComposite in="ink" in2="SourceGraphic" operator="in"/></filter></svg><div class="dojo-scrolls" aria-hidden="true"><img class="dojo-scroll scroll-karatedo" src="bilder/karatedo-clean.png?v=2" alt=""><img class="dojo-scroll scroll-shuhari" src="bilder/shuhari-matched.png?v=3" alt=""></div><div class="hero-rotation-slide is-active dojo-foreground"><img class="hero-portrait hero-portrait-kenneth" src="bilder/karate-hero.png" alt="Karateutövare i vit dräkt och svart bälte" width="1537" height="1023" fetchpriority="high"><div class="hero-person-facts"><h2>Kenneth Waara</h2><div class="hero-person-detail-row"><div class="hero-person-detail-text"><p>Technical director <span class="hero-person-grade">· 5 dan</span></p><p class="hero-person-club">Dala karateklubb - Ludvika</p></div><div class="hero-person-club-logo"><img class="hero-logo-knockout" src="bilder/ludvika-logo.jpg" alt="Dala karateklubb - Ludvika" width="1692" height="1620"></div></div></div></div><div class="hero-rotation-slide dojo-foreground hero-person-tim" aria-hidden="true"><div class="hero-portrait-stage"><img class="hero-portrait hero-portrait-new" src="bilder/tim-hero-shadow.png" alt="Tim Farley"></div><div class="hero-person-facts"><h2>Tim Farley</h2><div class="hero-person-detail-row"><div class="hero-person-detail-text"><p>Klubbledare <span class="hero-person-grade">- 2 dan</span></p><p class="hero-person-club">Heiki Shotokan - Storuman</p></div><div class="hero-person-club-logo"><img class="hero-logo-heiki" src="bilder/Storuman.jpg" alt="Heiki Shotokan - Storuman" width="1024" height="1024"></div></div></div></div><div class="hero-rotation-slide dojo-foreground hero-person-katrine" aria-hidden="true"><div class="hero-portrait-stage"><img class="hero-portrait hero-portrait-new" src="bilder/katrine-hero-shadow.png" alt="Katrin A Holmgren"></div><div class="hero-person-facts"><h2>Katrin A Holmgren</h2><div class="hero-person-detail-row"><div class="hero-person-detail-text"><p>Klubbledare <span class="hero-person-grade">- 2 dan</span></p><p class="hero-person-club">Heiki Shotokan - Storuman</p></div><div class="hero-person-club-logo"><img class="hero-logo-heiki" src="bilder/Storuman.jpg" alt="Heiki Shotokan - Storuman" width="1024" height="1024"></div></div></div></div><div class="hero-rotation-controls" hidden><button type="button" data-prev aria-label="Föregående bild" title="Föregående bild">&#8249;</button><button type="button" data-pause aria-label="Pausa bildspel" title="Pausa bildspel" data-play-label="Starta bildspel" data-pause-label="Pausa bildspel">&#10074;&#10074;</button><button type="button" data-next aria-label="Nästa bild" title="Nästa bild">&#8250;</button></div></section>
     
     <section class="wrap clubs" id="klubbar" aria-labelledby="club-heading"><div class="section-heading"><div><h2 id="club-heading">Våra klubbar i Sverige:</h2></div><div class="clubs-hombu"><a href="https://www.hdki.org/">Vår Hombu Dojo på Irland <span aria-hidden="true">↗</span></a></div></div>
       <div class="club-grid">
@@ -29,5 +29,48 @@
     </section>
   </main>
   <footer><div class="wrap footer-inner"><div class="footer-brand">HDKI SWEDEN</div><p>Tradition · Innovation · Respect · Collaboration</p><p>© 2026 HDKI Sweden</p></div></footer>
-</body>
+<script>
+(() => {
+  const gallery = document.querySelector('.hero-rotation');
+  const allSlides = [...gallery.querySelectorAll('.hero-rotation-slide')];
+  let slides = [allSlides[0]];
+  const controls = gallery.querySelector('.hero-rotation-controls');
+  const toggle = controls.querySelector('[data-pause]');
+  let index = 0, timer;
+  let playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(next) {
+    index = (next + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === index);
+      slide.setAttribute('aria-hidden', String(i !== index));
+    });
+  }
+  function schedule() {
+    clearInterval(timer);
+    if (playing && slides.length > 1 && !document.hidden) timer = setInterval(() => show(index + 1), 7500);
+    toggle.textContent = playing ? '❚❚' : '▶';
+    const label = playing ? toggle.dataset.pauseLabel : toggle.dataset.playLabel;
+    toggle.setAttribute('aria-label', label);
+    toggle.title = label;
+  }
+  controls.querySelector('[data-prev]').addEventListener('click', () => {show(index - 1); schedule();});
+  controls.querySelector('[data-next]').addEventListener('click', () => {show(index + 1); schedule();});
+  toggle.addEventListener('click', () => {playing = !playing; schedule();});
+  document.addEventListener('visibilitychange', schedule);
+  Promise.all(allSlides.slice(1).map(slide => {
+    const img = slide.querySelector('img');
+    return new Promise(resolve => {
+      if (img.complete) resolve(img.naturalWidth ? slide : null);
+      else {
+        img.addEventListener('load', () => resolve(slide), {once:true});
+        img.addEventListener('error', () => resolve(null), {once:true});
+      }
+    });
+  })).then(available => {
+    slides = [allSlides[0], ...available.filter(Boolean)];
+    controls.hidden = slides.length < 2;
+    if (slides.length > 1) schedule();
+  });
+})();
+</script></body>
 </html>
