@@ -68,3 +68,4 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 /* Match the visible body center of the three cutouts without modifying the approved image. */
 .variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(4.85%)}
 @media(max-width:640px){.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(5.75%)}}
+.variant-1 .hero-person-bjorn .hero-portrait-stage{transform:translateY(-4%) scale(.94)}
