@@ -38,10 +38,8 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 .variant-1 .hero-rotation-slide.is-active{opacity:1;visibility:visible;transition:opacity .8s ease;z-index:1}
 /* The floor shadows sit beneath each transparent portrait, in image coordinates. */
 .variant-1 .hero-portrait-stage{position:relative;width:84.375%;height:100%;flex:none;transform-origin:center bottom}
-.variant-1 .hero-rotation .hero-portrait-stage .hero-portrait-new{position:relative;z-index:1;object-position:center bottom;width:100%;height:100%;object-fit:contain}
+.variant-1 .hero-rotation .hero-portrait-stage .hero-portrait{position:relative;z-index:1;object-position:center bottom;width:100%;height:100%;object-fit:contain}
 /* The actual cast shadows are baked into the transparent portrait PNG files. */
-.variant-1 .hero-person-tim .hero-portrait-stage{transform:translateY(-3%)}
-.variant-1 .hero-person-katrine .hero-portrait-stage{transform:translateY(-4%) scale(.91)}
 @media(max-width:640px){.variant-1 .hero-portrait-stage{width:100%;height:88.889%}}
 .variant-1 .hero-rotation-controls{position:absolute;z-index:3;bottom:12px;left:12px;display:flex;gap:6px;align-items:center}
 .variant-1 .hero-rotation-controls[hidden]{display:none}
@@ -65,9 +63,15 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 .variant-1 .hero-person-club-logo .hero-logo-knockout{filter:url(#hero-logo-transparent)}
 .variant-1 .hero-person-club-logo .hero-logo-heiki{clip-path:polygon(25% 0,100% 1.6%,100% 76.5%,77% 98.5%,0 99%,0 18%,18% 9%,20% 4%)}
 @media(max-width:640px){.variant-1 .hero-person-detail-row{gap:4px}.variant-1 .hero-person-club-logo{flex-basis:clamp(23px,6vw,38px)}}
-/* Match the visible body center of the three cutouts without modifying the approved image. */
-.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(4.85%)}
-@media(max-width:640px){.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(5.75%)}}
-.variant-1 .hero-person-bjorn .hero-portrait-stage{transform:translateY(-4%) scale(.94)}
+/* Normalize body centers and floor contact without changing the source PNGs. */
 
-.variant-1 .hero-person-ola .hero-portrait-stage{transform:translateY(-3%) scale(.97)}
+
+/* Optional deeper placement; neutral values (1 and 0%) restore the approved layout. */
+.variant-1 .hero-rotation{--portrait-depth-scale:.8;--portrait-depth-y:-8.5%}
+.variant-1 .hero-portrait-stage{transform:translate(var(--portrait-x,0%),calc(var(--portrait-y,0%) + var(--portrait-depth-y,0%))) scale(calc(var(--portrait-scale,1) * var(--portrait-depth-scale,1)))}
+/* Align the forwardmost foot near the same floor line; retain each stance and aspect ratio. */
+.variant-1 .hero-person-kenneth{--portrait-x:5.75%;--portrait-y:0%;--portrait-scale:1}
+.variant-1 .hero-person-bjorn{--portrait-x:1.15%;--portrait-y:-5.5%;--portrait-scale:.94}
+.variant-1 .hero-person-tim{--portrait-x:.3%;--portrait-y:-4.3%;--portrait-scale:.965}
+.variant-1 .hero-person-katrine{--portrait-x:.1%;--portrait-y:-4.9%;--portrait-scale:.92}
+.variant-1 .hero-person-ola{--portrait-x:.7%;--portrait-y:-4.3%;--portrait-scale:.95}
