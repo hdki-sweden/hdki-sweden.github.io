@@ -69,3 +69,5 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 .variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(4.85%)}
 @media(max-width:640px){.variant-1 .hero-rotation .hero-portrait-kenneth{transform:translateX(5.75%)}}
 .variant-1 .hero-person-bjorn .hero-portrait-stage{transform:translateY(-4%) scale(.94)}
+
+.variant-1 .hero-person-ola .hero-portrait-stage{transform:translateY(-3%) scale(.97)}
