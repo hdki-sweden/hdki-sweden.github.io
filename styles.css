@@ -75,3 +75,12 @@ footer .language-switch [aria-current=page]{color:var(--paper)}
 .variant-1 .hero-person-tim{--portrait-x:.3%;--portrait-y:-4.3%;--portrait-scale:.965}
 .variant-1 .hero-person-katrine{--portrait-x:.1%;--portrait-y:-4.9%;--portrait-scale:.92}
 .variant-1 .hero-person-ola{--portrait-x:.7%;--portrait-y:-4.3%;--portrait-scale:.95}
+/* Yamakai instructors stand together, with a separate fact card on each side. */
+.variant-1 .hero-person-salen{--portrait-x:0%;--portrait-y:-4.3%;--portrait-scale:.95}
+.variant-1 .hero-person-salen .hero-person-facts{width:26%;top:52%}
+.variant-1 .hero-person-salen .hero-person-facts-left{left:5.5%;right:auto}
+.variant-1 .hero-person-salen .hero-person-facts-right{right:5.5%;left:auto}
+.variant-1 .hero-person-salen .hero-person-facts h2{font-size:clamp(18px,2.7vw,34px);overflow-wrap:normal}
+.variant-1 .hero-person-salen .hero-person-club-logo img{top:50%;bottom:auto;height:auto;aspect-ratio:1;transform:translateY(-50%);clip-path:ellipse(48.2% 49.2% at 50% 50.8%)}
+.club-image img[src="bilder/yamakai-logo.png"]{width:auto;max-width:100%;aspect-ratio:1;clip-path:ellipse(48.2% 49.2% at 50% 50.8%)}
+@media(max-width:640px){.variant-1 .hero-person-salen .hero-person-facts{width:28%;top:44%}.variant-1 .hero-person-salen .hero-person-facts-left{left:3%}.variant-1 .hero-person-salen .hero-person-facts-right{right:3%}.variant-1 .hero-person-salen .hero-person-facts h2{font-size:clamp(13px,3.5vw,22px)}.variant-1 .hero-person-salen .hero-person-detail-row{flex-direction:column;align-items:flex-start}.variant-1 .hero-person-salen .hero-person-club-logo{width:clamp(24px,6vw,38px);flex-basis:clamp(24px,6vw,38px)}}
